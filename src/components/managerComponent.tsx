@@ -1,7 +1,6 @@
 import { Button, Stack, Tooltip } from "@mui/material";
 import RecyclerComponent from "./recyclerComponent";
 import React, { useEffect, useState } from "react";
-import InstructionsComponent from "./instructionsComponent";
 
 type Recycler = {
   id: number;
